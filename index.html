@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Découvrez PromptIron, projet d’idéation Epitech qui explore la protection des PME contre la divulgation par recoupement dans les assistants d’IA.">
+  <title>PromptIron · Projet ESP Epitech</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="shell top">
+    <a class="wordmark" href="#accueil"><img src="logo.png" width="38" height="38" alt="">PromptIron</a>
+    <nav aria-label="Navigation principale">
+      <a href="#scenario">Le risque</a>
+      <a href="#mercato">Recrutement</a>
+    </nav>
+  </header>
+  <main id="accueil" class="shell">
+    <section class="hero" aria-labelledby="titre">
+      <div>
+        <p class="eyebrow">Epitech Paris · ESP · MSc 2028</p>
+        <h1 id="titre">L’IA devine.<br><em>PromptIron prévient.</em></h1>
+        <p class="intro">Protégez aussi ce que l’IA pourrait déduire. PromptIron explore comment aider les PME à repérer les fuites qui se construisent au fil d’une conversation.</p>
+        <a class="button" href="#mercato">Découvrir les postes</a>
+      </div>
+      <div class="visual"><img src="banner.png" alt="Bannière PromptIron illustrant la réduction du nombre d’entreprises possibles par recoupement"></div>
+    </section>
+    <section id="scenario" class="section" aria-labelledby="scenario-titre">
+      <p class="eyebrow">Scénario fictif</p>
+      <h2 id="scenario-titre">Quatre détails suffisent à désigner une entreprise.</h2>
+      <p>Un salarié demande de l’aide à une IA pour préparer un rachat confidentiel. Le nom de la société reste absent de la conversation. Le secteur, la ville, l’effectif et le nombre d’entrepôts réduisent pourtant progressivement le nombre de correspondances dans un annuaire fictif.</p>
+      <ol class="steps" aria-label="Entreprises compatibles après chaque indice">
+        <li><strong>40</strong>Au départ</li>
+        <li><strong>8</strong>Logistique du froid</li>
+        <li><strong>3</strong>Lyon</li>
+        <li><strong>2</strong>210 salariés</li>
+        <li><strong>1</strong>Trois entrepôts</li>
+      </ol>
+      <p>Privacy Mirror est le concept qui examine les indices ensemble, explique le risque avant l’envoi et propose une reformulation. Dans ce scénario, élargir « Lyon » à « Auvergne-Rhône-Alpes » et remplacer « trois entrepôts » par « plusieurs entrepôts » laisse cinq entreprises possibles. Un filtre qui cherche uniquement des mots interdits dans chaque message peut manquer ce recoupement.</p>
+    </section>
+    <section class="section split" aria-labelledby="vision">
+      <div>
+        <p class="eyebrow">La vision du projet</p>
+        <h2 id="vision">Encadrer l’IA dans les PME.</h2>
+        <p>Nous visons d’abord les PME françaises de services de 50 à 249 salariés qui manipulent des dossiers clients confidentiels. Le concept prévoit une analyse sur le poste, des règles configurables et des indicateurs par équipe. Le contenu des messages reste sur le poste dans le fonctionnement envisagé.</p>
+        <p class="note">Phase T7, idéation. Le storyboard illustre le concept avec des données fictives. Les entretiens terrain et la faisabilité d’une analyse par IA locale restent à vérifier.</p>
+      </div>
+      <div class="media">
+        <h3>Teaser du projet</h3>
+        <video controls preload="metadata" playsinline poster="banner.png" src="teaser.mp4">
+          <a href="teaser.mp4">Ouvrir le teaser</a>
+        </video>
+        <p><a href="affiche.pdf">Ouvrir l’affiche A3 (PDF)</a></p>
+      </div>
+    </section>
+    <section id="mercato" class="section" aria-labelledby="mercato-titre">
+      <p class="eyebrow">Mercato Epitech</p>
+      <h2 id="mercato-titre">Quatre postes à pourvoir.</h2>
+      <p>Le projet réunit Vincent Plessy, Emmanuel Arakelian et Idriss Askri. L’équipe vise sept membres pour cadrer le projet en T8 et développer puis évaluer la solution en T9 et T10.</p>
+      <ul class="roles">
+        <li><strong>IA locale</strong>Évaluer la détection des indices et des paraphrases sur des postes de PME.</li>
+        <li><strong>Back-end et API</strong>Concevoir la gestion des règles et les indicateurs agrégés.</li>
+        <li><strong>Console et UX</strong>Rendre les alertes et les règles compréhensibles pour les salariés et les administrateurs.</li>
+        <li><strong>DevSecOps</strong>Préparer les tests, la distribution et les contrôles de sécurité.</li>
+      </ul>
+      <a class="button" href="https://innovation.epitech.eu/">Retrouver PromptIron sur Innovation</a>
+    </section>
+  </main>
+  <footer class="shell">PromptIron · Projet d’idéation ESP · Epitech MSc 2028</footer>
+</body>
+</html>
